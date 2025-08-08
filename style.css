@@ -1,0 +1,66 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.login-container, .fun-container {
+    margin-top: 60px;
+    background: white;
+    display: inline-block;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+}
+
+input {
+    display: block;
+    width: 250px;
+    margin: 10px auto;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button, .fun-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.google-btn {
+    background: #db4437;
+    color: white;
+}
+
+.login-btn {
+    background: #4caf50;
+    color: white;
+}
+
+.fun-btn {
+    background: #ff9800;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.fun-btn:hover {
+    background: #e68900;
+}
+
+.divider {
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+.facts {
+    list-style: none;
+    padding: 0;
+}
